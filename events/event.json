@@ -1,0 +1,38 @@
+{
+  "Records": [
+    {
+      "eventVersion": "2.1",
+      "eventSource": "aws:s3",
+      "awsRegion": "ap-south-1",
+      "eventTime": "2026-02-28T15:41:56.573Z",
+      "eventName": "ObjectCreated:Put",
+      "userIdentity": {
+        "principalId": "ARY9WRGFPVV82"
+      },
+      "requestParameters": {
+        "sourceIPAddress": "223.231.173.40"
+      },
+      "responseElements": {
+        "x-amz-request-id": "HK1M4KA9DGGVDTXQ",
+        "x-amz-id-2": "nliI+eoRwxxZii6peIKiPd78eJnZukFwRYRvYR2d4MRCHDR9G/V8UqFCovCtFkULbTmGc/yAbTHFarLkBZU/DVkvk7zDaZfFGovsttFriNo="
+      },
+      "s3": {
+        "s3SchemaVersion": "1.0",
+        "configurationId": "079b60fc-c796-492c-95cd-4a985fe55483",
+        "bucket": {
+          "name": "buckfeb28",
+          "ownerIdentity": {
+            "principalId": "ARY9WRGFPVV82"
+          },
+          "arn": "arn:aws:s3:::buckfeb28"
+        },
+        "object": {
+          "key": "source/sales_data.csv",
+          "size": 5739,
+          "eTag": "af83d113GmLkaZvKbncgXkNj9hL8cQJCSCjXscK",
+          "sequencer": "0069A30CC4889CF514"
+        }
+      }
+    }
+  ]
+}
